@@ -1,0 +1,29 @@
+{
+  "agent_name": "Prospect Scoring Agent",
+  "agent_id": "699736d3af750e230a9028ab",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "company_name": "string",
+    "company_summary": "string",
+    "total_prospects_scored": "number",
+    "prospects": [
+      {
+        "full_name": "string",
+        "job_title": "string",
+        "email": "string",
+        "phone": "string",
+        "linkedin_url": "string",
+        "department": "string",
+        "seniority": "string",
+        "fit_score": "number",
+        "priority_tier": "string",
+        "insight": "string",
+        "outreach_recommendation": "string"
+      }
+    ],
+    "overall_company_fit": "string",
+    "key_buying_signals": ["string"]
+  }
+}

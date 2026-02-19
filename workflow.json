@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Company Name",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Prospect Research Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699736fd6193c0774e0bbb96"
+    },
+    {
+      "id": "company_research_agent",
+      "type": "Agent",
+      "label": "Company Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699736d24244c70789da255a"
+    },
+    {
+      "id": "contact_discovery_agent",
+      "type": "Agent",
+      "label": "Contact Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699736e8e6d3f9483e207d7a"
+    },
+    {
+      "id": "prospect_scoring_agent",
+      "type": "Agent",
+      "label": "Prospect Scoring Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699736d3af750e230a9028ab"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "company_research_agent" },
+    { "source": "manager_agent", "target": "contact_discovery_agent" },
+    { "source": "manager_agent", "target": "prospect_scoring_agent" }
+  ],
+  "agents": {
+    "prospect_research_manager": {
+      "agent_id": "699736fd6193c0774e0bbb96",
+      "name": "Prospect Research Manager",
+      "role": "Prospect Research Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": [
+        "699736d24244c70789da255a",
+        "699736e8e6d3f9483e207d7a",
+        "699736d3af750e230a9028ab"
+      ]
+    },
+    "company_research_agent": {
+      "agent_id": "699736d24244c70789da255a",
+      "name": "Company Research Agent",
+      "role": "Company Research Specialist",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false,
+      "tools": []
+    },
+    "contact_discovery_agent": {
+      "agent_id": "699736e8e6d3f9483e207d7a",
+      "name": "Contact Discovery Agent",
+      "role": "Contact Discovery & Enrichment Specialist",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false,
+      "tools": ["APOLLO_PEOPLE_SEARCH", "APOLLO_PEOPLE_ENRICHMENT", "APOLLO_ORGANIZATION_ENRICHMENT"]
+    },
+    "prospect_scoring_agent": {
+      "agent_id": "699736d3af750e230a9028ab",
+      "name": "Prospect Scoring Agent",
+      "role": "Prospect Scoring & Ranking Analyst",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "is_manager": false,
+      "tools": []
+    }
+  }
+}

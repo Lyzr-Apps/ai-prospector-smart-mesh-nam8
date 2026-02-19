@@ -1,0 +1,26 @@
+{
+  "app_name": "ProspectIQ",
+  "description": "AI Company Prospect Finder — researches companies, discovers contacts via Apollo, and produces scored/ranked prospect lists for AI app builder sales.",
+  "created_at": "2026-02-19",
+  "agent_ids": {
+    "company_research_agent": "699736d24244c70789da255a",
+    "contact_discovery_agent": "699736e8e6d3f9483e207d7a",
+    "prospect_scoring_agent": "699736d3af750e230a9028ab",
+    "prospect_research_manager": "699736fd6193c0774e0bbb96"
+  },
+  "primary_agent_id": "699736fd6193c0774e0bbb96",
+  "manager_agent_id": "699736fd6193c0774e0bbb96",
+  "managed_agents": [
+    "699736d24244c70789da255a",
+    "699736e8e6d3f9483e207d7a",
+    "699736d3af750e230a9028ab"
+  ],
+  "architecture": "manager-subagent",
+  "tool_integrations": {
+    "apollo": {
+      "agent_id": "699736e8e6d3f9483e207d7a",
+      "actions": ["APOLLO_PEOPLE_SEARCH", "APOLLO_PEOPLE_ENRICHMENT", "APOLLO_ORGANIZATION_ENRICHMENT"],
+      "source": "composio"
+    }
+  }
+}

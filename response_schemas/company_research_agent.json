@@ -1,0 +1,21 @@
+{
+  "agent_name": "Company Research Agent",
+  "agent_id": "699736d24244c70789da255a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "company_name": "string",
+    "overview": "string",
+    "industry": "string",
+    "headquarters": "string",
+    "employee_count": "string",
+    "revenue_estimate": "string",
+    "funding_summary": "string",
+    "tech_stack": ["string"],
+    "recent_news": [{ "headline": "string", "summary": "string" }],
+    "strategic_priorities": ["string"],
+    "competitors": ["string"],
+    "ai_adoption_signals": "string"
+  }
+}

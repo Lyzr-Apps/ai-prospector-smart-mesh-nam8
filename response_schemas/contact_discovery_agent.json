@@ -1,0 +1,28 @@
+{
+  "agent_name": "Contact Discovery Agent",
+  "agent_id": "699736e8e6d3f9483e207d7a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "company_name": "string",
+    "organization_info": {
+      "apollo_id": "string",
+      "domain": "string",
+      "industry": "string",
+      "employee_range": "string"
+    },
+    "contacts": [
+      {
+        "full_name": "string",
+        "job_title": "string",
+        "email": "string",
+        "phone": "string",
+        "linkedin_url": "string",
+        "seniority": "string",
+        "department": "string"
+      }
+    ],
+    "total_contacts_found": "number"
+  }
+}
